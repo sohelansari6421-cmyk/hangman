@@ -1,0 +1,6 @@
+Stock Portfolio Report
+-------------------------
+AAPL: 1000 shares @ $180 = $180000
+TSLA: 1000 shares @ $250 = $250000
+-------------------------
+TOTAL VALUE: $430000
